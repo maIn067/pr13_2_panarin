@@ -1,0 +1,38 @@
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.exe
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.deps.json
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.runtimeconfig.json
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.runtimeconfig.dev.json
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.dll
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\ref\pr13_2_panarin.dll
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.pdb
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.csproj.AssemblyReference.cache
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.Form1.resources
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.Properties.Resources.resources
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.csproj.GenerateResource.cache
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.AssemblyInfoInputs.cache
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.AssemblyInfo.cs
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.csproj.CoreCompileInputs.cache
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.dll
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\ref\pr13_2_panarin.dll
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.pdb
+C:\Users\305-12\Desktop\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.genruntimeconfig.cache
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.exe
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.deps.json
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.runtimeconfig.json
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.runtimeconfig.dev.json
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.dll
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\bin\Debug\net5.0-windows\pr13_2_panarin.pdb
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.csproj.AssemblyReference.cache
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.Form1.resources
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.Properties.Resources.resources
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.csproj.GenerateResource.cache
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.AssemblyInfoInputs.cache
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.AssemblyInfo.cs
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.csproj.CoreCompileInputs.cache
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.dll
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\refint\pr13_2_panarin.dll
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.pdb
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\pr13_2_panarin.genruntimeconfig.cache
+C:\Users\шерстяной батат\Desktop\pr13_2_panarin\pr13_2_panarin\pr13_2_panarin\obj\Debug\net5.0-windows\ref\pr13_2_panarin.dll
